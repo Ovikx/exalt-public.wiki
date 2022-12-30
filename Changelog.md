@@ -1,0 +1,40 @@
+# Changelog
+All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
+
+## [22.11.0] - 2022-12-02
+### New Features
+- X CLASS GEAR: 0.001% chance to obtain from any crate
+- User `/profile` lookup: Look up someone else's profile using the `user` option
+- More lore excerpts
+- Excluding exalted items from `/sell-all`
+- Multiple inputs for `/unequip` and `/info inventory`
+
+### Balances
+- Additive referrals: The number of crates you and your referral get increases with the number of referrals you have
+- Stun immunity in `/fight`: Combatants whose stuns just wore off get stun immunity for 1 turn
+- Global enemy buff: Enemies' strengths now follow an exponential curve
+
+## [22.10.0] - 2022-10-29
+### New features
+- `/open-all-crates`: Pretty self-explanatory command lol
+- Added a new sword move, `Duelist's Rite`! It increases the damage of you and your enemy
+- Parry move for shield
+- `/reset-biome`: Use whenever you have no idea which biome you're supposed to be fighting in
+- `/auto-equip`: Automatically installs mods onto your weapon and armor!
+- You can now switch between rankings using a dropdown in `/leaderboard`
+- You can now equip multiple things at a time with `/equip` by separating your item IDs with spaces (ex: "abcd efgh ijkl")
+
+### Balances
+- `/daily`'s cooldown was reduced from 24 hours to 20 hours
+- Gun's `Flash Shot`'s cooldown was reduced
+- Armor damage resistances are now less chaotic
+- All enemies were buffed
+- Retreating rebalances: You won't lose rating only if you are on your first turn AND you are in at least your second fight
+- S-class chances were reduced from 2% to 1% and B-class chances were increased from 25% to 26%
+- Minimum S-class damage was increased from 60 to 70
+
+### Fixes
+- Removed the possibility of your rating going negative in `/fight`
+- Added ID information to `/info inventory` embed
+- Added footer tip to `/inventory type:Excerpts`
+- Enemy ratings should now behave when your rating is above 1000
