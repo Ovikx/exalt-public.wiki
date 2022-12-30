@@ -1,1 +1,1 @@
-stuff
+[Join the Discord server!](https://discord.com/invite/X5AEQt9qaK)
