@@ -38,3 +38,14 @@ All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For e
 - Added ID information to `/info inventory` embed
 - Added footer tip to `/inventory type:Excerpts`
 - Enemy ratings should now behave when your rating is above 1000
+
+## [22.09.0] - 2022-10-01
+### New features
+- Marketplace querying: You can now search for specific types of items using the options for `/marketplace listings`
+- Lore excerpt collection: You can collect little excerpts of lore by fighting enemies. They drop randomly. You can view the title names in your `/inventory` and read their content using `/read-excerpt`.
+- Rewards for being in the support server: By being in the support server, you get 1.5x more coins and XP!
+- Most used command: Check the most used commands with `/most-used`
+- Sell all command: Sell specific types of items with `/sell-all`
+- Minigame: Added a Risk-style PvP minigame `/minigame` (name pending)
+- PVP FIGHT!!: `/fight` now has a user option that lets you challenge another user to a fight. There are no stakes, but feel free to make your own :P
+- Daily reward command: Daily streaks, baby. The longer you keep up your streak, the more crates you get from your daily reward. Claim your daily streak with `/daily`. `/leaderboard` also now tracks the highest daily streaks.
