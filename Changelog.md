@@ -1,4 +1,3 @@
-# Changelog
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
 ## [22.11.0] - 2022-12-02
