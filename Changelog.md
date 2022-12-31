@@ -1,6 +1,26 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+## [22.12.0] - 2022-12-31
+This is a smaller update with some balancing changes. Next update will be the largest one yet.
+
+### New features
+- Achievements! View your achievements in the Achievements page in your `/profile`
+- Equip an achievement as your title on your `/profile` with `/change-setting profile-title`
+
+### Balances
+- `/start` now rewards 8 Weapon and Armor Crates instead of just 1 Weapon Crate
+- Minimum defense on S class armor has been increased from 60 to 70
+- Stuns don't overwrite existing stuns anymore
+- Exalted mod drop chance has been reduced from 2% to 1% to match the current S class drop chance
+
+### Fixes
+- `/sell-all` has been refactored; much less prone to crashing now
+- `/open-all-crates` now has an item cap of 1000 per category (weapons, armors, mods) to prevent the bot from crashing
+- Navigating to the Skills page in `/profile` now works
+
 ## [22.11.0] - 2022-12-02
+Some balancing changes in `/fight` and a new uber-rare class.
+
 ### New Features
 - X CLASS GEAR: 0.001% chance to obtain from any crate
 - User `/profile` lookup: Look up someone else's profile using the `user` option
@@ -14,6 +34,8 @@ All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For e
 - Global enemy buff: Enemies' strengths now follow an exponential curve
 
 ## [22.10.0] - 2022-10-29
+Focused on QOL changes this month.
+
 ### New features
 - `/open-all-crates`: Pretty self-explanatory command lol
 - Added a new sword move, `Duelist's Rite`! It increases the damage of you and your enemy
@@ -39,6 +61,8 @@ All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For e
 - Enemy ratings should now behave when your rating is above 1000
 
 ## [22.09.0] - 2022-10-01
+A bunch of new features.
+
 ### New features
 - Marketplace querying: You can now search for specific types of items using the options for `/marketplace listings`
 - Lore excerpt collection: You can collect little excerpts of lore by fighting enemies. They drop randomly. You can view the title names in your `/inventory` and read their content using `/read-excerpt`.
