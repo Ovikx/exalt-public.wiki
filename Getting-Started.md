@@ -7,22 +7,23 @@ Welcome to Exalt! The point of this Discord game is to fight enemies and get str
 1. To get started with the game, you need to choose your starter weapon! Use `/start` and select your weapon of choice.
     - Each weapon has its specialties, but don't worry too much about your starter weapon since you're given more free stuff when you complete the command. It's very easy to switch between weapon types.
 2. Use `/fight` to start fighting some enemies with your gear!
+    - To attack an enemy, hit one of the blue buttons at the bottom of the message. Those are your **moves**. Once the enemy has made their move, you can attack again. If you don't have enough **energy**, then press the `Pass` button.
 
 Keep going to the next short section to make yourself more ✨powerful✨!
 
 ## Super basic customization
 
 1. Open all of your **crates** with `/open-all-crates`! You've been given some as a starter pack of sorts. If you want a specific weapon type, you can specify which weapon you want in the `weapon-type` option.
+    - There are 5 types of item classes: C, B, A, S, and X, all ranked from least to greatest in terms of power and rarity. Hopefully you got at least a B class! If not, you'll definitely get one or better soon.
     - If you want to buy more crates using Coins, see `/crate-shop`.
 2. You just got some new gear from opening those crates, so view your inventory with `/inventory`.
-3. Once you've found a weapon you want to equip, equip it with `/equip`! This command requires the 4 character ID of your weapon. For example, if I want to equip a weapon in my inventory that has the ID of `fhnc`, I would type `fhnc` into the `item-ids` option.
+    - To view the information about a specific item, use `/info inventory` and input the item's 4-character ID.
+3. Once you've found a weapon you want to equip, equip it with `/equip`! This command requires the 4 character-ID of your weapon. For example, if I want to equip a weapon in my inventory that has the ID of `fhnc`, I would type `fhnc` into the `item-ids` option.
 4. Use `/auto-equip`! This automatically equips your new **mods** onto your gear.
 
 Don't worry if you don't quite understand what's going on yet; we'll explain it in the next section.
 
 ## How fighting works
-
-To attack an enemy, hit one of the blue buttons at the bottom of the message. Once the enemy has made their move, you can attack again.
 
 Hopefully you've already acquainted yourself with the fighting system by using the `/fight` command. As you saw, you fight enemies by using **moves** that spend your **energy**. 
 
