@@ -1,5 +1,7 @@
 Welcome to Exalt! The point of this Discord game is to fight enemies and get stronger by collecting more powerful gear and upgrades. You'll find that the bot offers a lot of features for gameplay, so we hope to help you get acquainted with the bot's basic features here in this guide. As always, [join the Discord server](https://discord.com/invite/X5AEQt9qaK) if you need any help or just want to chill out with the rest of the community.
 
+**TL;DR** — Just use `/start` and then `/fight`
+
 ## Starting the game
 **Follow these steps to get started right away:**
 1. To get started with the game, you need to choose your starter weapon! Use `/start` and select your weapon of choice.
