@@ -4,7 +4,7 @@ Welcome to the Exalt wiki! You will find documentation, changelogs, and other he
 - [Getting Started](https://github.com/Ovikx/exalt-public/wiki/Getting-Started)
 
 ## Advanced
-- todo: add advanced tutorial links here
+- [Advanced Modding](https://github.com/Ovikx/exalt-public/wiki/Modding)
 
 ## Important links
 - [Discord server](https://discord.com/invite/X5AEQt9qaK)
