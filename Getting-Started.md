@@ -59,3 +59,6 @@ There are 4 types of mods:
 That's kind of a lot of mod types to explain in a beginner tutorial, so we'll only explain Moves here. As we've mentioned before, the move you use in `/fight` is just a mod installed on your weapon. Moves are what make their respective weapons special. Each one has its own damage, energy cost, and damage types. 
 
 You can use `/equip` to install mods onto your weapons and armor. There's also `/auto-equip`, which will automatically equip mods onto your weapon and armor.
+
+### Advanced stuff
+If you want to learn more, check out the [advanced guides on the Home page](https://github.com/Ovikx/exalt-public/wiki#advanced).
