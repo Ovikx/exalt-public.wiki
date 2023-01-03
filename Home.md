@@ -1,7 +1,7 @@
 Welcome to the Exalt wiki! You will find documentation, changelogs, and other helpful information here.
 
 ## New Players
-- todo: add tutorial links here
+- [Getting Started](./Getting-Started.md)
 
 ## Advanced
 - todo: add advanced tutorial links here
