@@ -8,6 +8,7 @@ Welcome to Exalt! The point of this Discord game is to fight enemies and get str
     - Each weapon has its specialties, but don't worry too much about your starter weapon since you're given more free stuff when you complete the command. It's very easy to switch between weapon types.
 2. Use `/fight` to start fighting some enemies with your gear!
     - To attack an enemy, hit one of the blue buttons at the bottom of the message. Those are your **moves**. Once the enemy has made their move, you can attack again. If you don't have enough **energy**, then press the `Pass` button.
+3. **(Optional)** Use `/profile` to view your profile! It contains important information such as your weapon, armor, and career stats. Keep this commmand close to you!
 
 Keep going to the next short section to make yourself more ✨powerful✨!
 
