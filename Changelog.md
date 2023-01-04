@@ -1,5 +1,29 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+## [23.01.0] - 2023-01-04
+Massive update—squads. Since this is a large update, there might be some bugs here and there. If you find one, report it in the [Discord server](https://discord.com/invite/X5AEQt9qaK).
+
+### New features
+- Squads! You can now team up with other players, wage war against other squads, and win coins from their banks. This new addition is pretty big, so the [squads guide](https://github.com/Ovikx/exalt-public/wiki/Squads) is here to help you out.
+- Gear upgrading: Upgrade your gear using squad coins
+    - Each gear can only be upgraded once
+
+### Changes
+- Improved the onboarding experience
+    - Added footers to `/profile`
+    - Added more footer tips to `/fight`
+    - Added more sections in `/help`
+- Added uptime information in `/bot-info` (this breaks sometimes, don't know why yet)
+- Lot of backend work
+    - Migrated the bot from [Eris](https://github.com/abalabahaha/eris) to [Oceanic.js](https://github.com/OceanicJS/Oceanic)
+        - Bot should still function the same as before
+    - A bunch of other changes that you don't need to care about
+
+### Fixes
+- Event listeners on `/fight` will automatically be killed after 20 minutes, so there should be less crashing
+    - Because of this, your endless `/fight` will be interrupted after 20 minutes. If this happens, just do `/fight` again; you didn't lose Rating from the interrupted fight.
+- Most commands now acknowledge the application command immediately; less "application didn't respond" errors
+
 ## [22.12.0] - 2022-12-31
 This is a smaller update with some balancing changes. Next update will be the largest one yet.
 
@@ -7,7 +31,7 @@ This is a smaller update with some balancing changes. Next update will be the la
 - Achievements! View your achievements in the Achievements page in your `/profile`
 - Equip an achievement as your title on your `/profile` with `/change-setting profile-title`
 
-### Balances
+### Changes
 - `/start` now rewards 8 Weapon and Armor Crates instead of just 1 Weapon Crate
 - Minimum defense on S class armor has been increased from 60 to 70
 - Stuns don't overwrite existing stuns anymore
@@ -28,7 +52,7 @@ Some balancing changes in `/fight` and a new uber-rare class.
 - Excluding exalted items from `/sell-all`
 - Multiple inputs for `/unequip` and `/info inventory`
 
-### Balances
+### Changes
 - Additive referrals: The number of crates you and your referral get increases with the number of referrals you have
 - Stun immunity in `/fight`: Combatants whose stuns just wore off get stun immunity for 1 turn
 - Global enemy buff: Enemies' strengths now follow an exponential curve
@@ -45,7 +69,7 @@ Focused on QOL changes this month.
 - You can now switch between rankings using a dropdown in `/leaderboard`
 - You can now equip multiple things at a time with `/equip` by separating your item IDs with spaces (ex: "abcd efgh ijkl")
 
-### Balances
+### Changes
 - `/daily`'s cooldown was reduced from 24 hours to 20 hours
 - Gun's `Flash Shot`'s cooldown was reduced
 - Armor damage resistances are now less chaotic
