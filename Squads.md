@@ -47,6 +47,8 @@ Combatants in the war will have 5 attacks against random NPC-controlled members 
 
 The rewards are based on the combat rating difference between the two squads. If a strong squad beats a weak squad (in terms of rating), then the strong squad's rewards will be small. However, if the weak squad somehow manages to beat the strong squad, the weak squad gets a ton of rewards. Can't afford to slip up as a strong squad! Slip up too much and your squad will go into huge debt.
 
+Wars are also how your squad can increase its Rating. You can view the squad leaderboard with `/squad leaderboard`.
+
 ### Declaring war
 Owners and officers (if they have the `war` permission) can declare war with `/squad war declare`. Note that your squad can only be in one war at a time and the target squad can't already be in a war.
 

@@ -10,6 +10,7 @@ You can easily browse the commands and their details by typing in `/squad` into 
 - /squad bid
     - submit
     - remove
+    - top
 - /squad war
     - view
     - declare
@@ -31,3 +32,4 @@ You can easily browse the commands and their details by typing in `/squad` into 
 - /squad invite
 - /squad research-levels
 - /squad upgrade-research
+- /squad leaderboard
