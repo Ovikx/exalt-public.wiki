@@ -5,6 +5,7 @@ Welcome to the Exalt wiki! You will find documentation, changelogs, and other he
 
 ## Advanced
 - [Advanced Modding](https://github.com/Ovikx/exalt-public/wiki/Modding)
+- [Squads](https://github.com/Ovikx/exalt-public/wiki/Squads)
 
 ## Important links
 - [Discord server](https://discord.com/invite/X5AEQt9qaK)
