@@ -1,5 +1,25 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+## [23.01.1] - 2023-01-22
+VOTE REWARDS!!
+
+### New features
+- `/vote` rewards and streaks: Works a lot like `/daily` except you can vote on multiple websites, multiple times a day, and it rewards coins instead of crates
+- `/squad bank pardon`: If your squad is in debt and has a rating of 0, you can pardon your squad's debt entirely
+
+### Changes
+- `/squad deposit` and `/squad withdraw` have been moved to the subcommand group `/squad bank` (example: `/squad bank deposit`)
+- Weapon/armor crate drop chance in `/fight` has been increased from 5% to 25%
+- Vote streaks are now visible on `/leaderboard`
+- `/fight` and `/squad profile` will now let you know if your squad is at war
+- Migrated bot back to [Eris](https://github.com/abalabahaha/eris) due to disappointing performance from [Oceanic.js](https://github.com/OceanicJS/Oceanic)
+- Added a component interaction cache to make component interaction responses faster
+
+### Fixes
+- `/buy-crate` no longer errors when leaving # of crates unspecified
+- `/squad change-setting join-code` is now properly restricted by customization level
+- Fixed a bug where stalemate wars never end
+
 ## [23.01.0] - 2023-01-04
 Massive update—squads. Since this is a large update, there might be some bugs here and there. If you find one, report it in the [Discord server](https://discord.com/invite/X5AEQt9qaK).
 
