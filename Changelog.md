@@ -1,5 +1,12 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+## [23.02.0] - 2023-02-15
+Long-needed balancing changes
+
+## Changes
+- Shield move `Shockwave`'s damage has been reduced by 10 across all classes
+- Sword move `Takedown`'s damage has been increased by 5 across all classes
+
 ## [23.01.1] - 2023-01-22
 VOTE REWARDS!!
 
