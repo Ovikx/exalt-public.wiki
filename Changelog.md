@@ -1,5 +1,11 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+## [23.02.1] - 2023-02-15
+Hotfix
+
+## Fixes
+- Fixed critical bug where 3000+ Rating would eventually become `NaN`
+
 ## [23.02.0] - 2023-02-15
 Long-needed balancing changes
 
