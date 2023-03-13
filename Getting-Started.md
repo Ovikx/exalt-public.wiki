@@ -66,7 +66,9 @@ You can use `/equip` to install mods onto your weapons and armor. There's also `
 If your energy is above 100, your attacks can do much more damage. For each "extra" energy you have, a 1% damage bonus gets added. If you're really curious and want to calculate the exact damage, use the following math:
 
 $\text{Let } d \text{ be the original damage}$
+
 $\text{Let } e \text{ be your current energy}$
+
 $\text{Supercharged damage} = \lfloor {d \cdot (\frac{\text{max}(0, e-100)}{100} + 1)} \rfloor$
 
 ### Advanced stuff
