@@ -1,15 +1,45 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+## [23.03.0] - 2023-03-13
+Weekly merchant, supercharged attacks, and a bunch of other random things
+
+### New features
+- Selzen Merchant: Use the `/merchant` subcommand group to buy some A and S class items from him! His items change once a week.
+- Supercharged attacks: If your energy is above 100, then your attack get a damage bonus depending on your extra energy (see https://github.com/Ovikx/exalt-public/wiki/Getting-Started#supercharged-attacks to read more about it)
+- `/daily` notifications: You can opt into `/daily` notifications with `/change-setting`
+- You can now use `/info inventory` on someone else's gear
+
+### Fixes
+- Fixed a bug where you could attack even when stunned with some good timing (thanks Solution for finding the bug)
+
+### Other changes
+- Removed the coin achievements
+- Added some vote achievements
+- Added a new level achievement
+- Added squad wiki page link to the `/squad create` response message
+- If you're sorting weapons/armor by class in `/inventory`, then they will automatically be sorted by damage within their respective classes
+- Added some more S-class weapon names
+- Refactored squad coins; you can bring your squad coins across squads now
+- `/daily` crate cap has been removed; you now get +1 crate for each week after the 4th week 
+- `/daily` has milestones now! You get a huge bonus every 50 days of keeping up your streak
+- Damage randomness in `/fight` has been slightly reduced
+- `War Ties` stat has been added to `/squad profile` (note that this stat doesn't account for wars that happened before this update)
+- Added a timeout message for `/fight`
+
+
+### What's next?
+Of course, I'll continue working on stuff in the todo list, but I'm currently planning on doing a complete revamp on how lore excerpts work. I'm thinking of 3 different narratives (we'll call them "echoes" (it sounds cool)) that you can progress through. Think of them as branches of stories. Instead of getting a random excerpt that makes no sense, you'll get the next excerpt from one of the narratives. Here's the kicker: each excerpt lets you fight a boss related to it.
+
 ## [23.02.1] - 2023-02-15
 Hotfix
 
-## Fixes
+### Fixes
 - Fixed critical bug where 3000+ Rating would eventually become `NaN`
 
 ## [23.02.0] - 2023-02-15
 Long-needed balancing changes
 
-## Changes
+### Changes
 - Shield move `Shockwave`'s damage has been reduced by 10 across all classes
 - Sword move `Takedown`'s damage has been increased by 5 across all classes
 

@@ -62,5 +62,13 @@ That's kind of a lot of mod types to explain in a beginner tutorial, so we'll on
 
 You can use `/equip` to install mods onto your weapons and armor. There's also `/auto-equip`, which will automatically equip mods onto your weapon and armor.
 
+### Supercharged Attacks
+If your energy is above 100, your attacks can do much more damage. For each "extra" energy you have, a 1% damage bonus gets added. If you're really curious and want to calculate the exact damage, use the following math:
+
+$\newcommand{\floor}[1]{\lfloor #1 \rfloor}$
+$\text{Let } d \text{ be the original damage}\\$
+$\text{Let } e \text{ be your current energy}\\$
+$\text{Supercharged damage} = \floor{d \cdot (\frac{\text{max}(0, e-100)}{100} + 1)}$
+
 ### Advanced stuff
 If you want to learn more, check out the [advanced guides on the Home page](https://github.com/Ovikx/exalt-public/wiki#advanced).
