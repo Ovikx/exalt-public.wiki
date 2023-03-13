@@ -1,6 +1,6 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
-## [23.03.0] - 2023-03-13
+# [23.03.0] - 2023-03-13
 Weekly merchant, supercharged attacks, and a bunch of other random things
 
 ### New features
@@ -30,20 +30,20 @@ Weekly merchant, supercharged attacks, and a bunch of other random things
 ### What's next?
 Of course, I'll continue working on stuff in the todo list, but I'm currently planning on doing a complete revamp on how lore excerpts work. I'm thinking of 3 different narratives (we'll call them "echoes" (it sounds cool)) that you can progress through. Think of them as branches of stories. Instead of getting a random excerpt that makes no sense, you'll get the next excerpt from one of the narratives. Here's the kicker: each excerpt lets you fight a boss related to it.
 
-## [23.02.1] - 2023-02-15
+# [23.02.1] - 2023-02-15
 Hotfix
 
 ### Fixes
 - Fixed critical bug where 3000+ Rating would eventually become `NaN`
 
-## [23.02.0] - 2023-02-15
+# [23.02.0] - 2023-02-15
 Long-needed balancing changes
 
 ### Changes
 - Shield move `Shockwave`'s damage has been reduced by 10 across all classes
 - Sword move `Takedown`'s damage has been increased by 5 across all classes
 
-## [23.01.1] - 2023-01-22
+# [23.01.1] - 2023-01-22
 VOTE REWARDS!!
 
 ### New features
@@ -63,7 +63,7 @@ VOTE REWARDS!!
 - `/squad change-setting join-code` is now properly restricted by customization level
 - Fixed a bug where stalemate wars never end
 
-## [23.01.0] - 2023-01-04
+# [23.01.0] - 2023-01-04
 Massive update—squads. Since this is a large update, there might be some bugs here and there. If you find one, report it in the [Discord server](https://discord.com/invite/X5AEQt9qaK).
 
 ### New features
@@ -87,7 +87,7 @@ Massive update—squads. Since this is a large update, there might be some bugs 
     - Because of this, your endless `/fight` will be interrupted after 20 minutes. If this happens, just do `/fight` again; you didn't lose Rating from the interrupted fight.
 - Most commands now acknowledge the application command immediately; less "application didn't respond" errors
 
-## [22.12.0] - 2022-12-31
+# [22.12.0] - 2022-12-31
 This is a smaller update with some balancing changes. Next update will be the largest one yet.
 
 ### New features
@@ -105,7 +105,7 @@ This is a smaller update with some balancing changes. Next update will be the la
 - `/open-all-crates` now has an item cap of 1000 per category (weapons, armors, mods) to prevent the bot from crashing
 - Navigating to the Skills page in `/profile` now works
 
-## [22.11.0] - 2022-12-02
+# [22.11.0] - 2022-12-02
 Some balancing changes in `/fight` and a new uber-rare class.
 
 ### New Features
@@ -120,7 +120,7 @@ Some balancing changes in `/fight` and a new uber-rare class.
 - Stun immunity in `/fight`: Combatants whose stuns just wore off get stun immunity for 1 turn
 - Global enemy buff: Enemies' strengths now follow an exponential curve
 
-## [22.10.0] - 2022-10-29
+# [22.10.0] - 2022-10-29
 Focused on QOL changes this month.
 
 ### New features
@@ -147,7 +147,7 @@ Focused on QOL changes this month.
 - Added footer tip to `/inventory type:Excerpts`
 - Enemy ratings should now behave when your rating is above 1000
 
-## [22.09.0] - 2022-10-01
+# [22.09.0] - 2022-10-01
 A bunch of new features.
 
 ### New features
