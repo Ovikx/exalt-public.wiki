@@ -1,5 +1,22 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+# [23.03.1] - 2023-03-14
+Probably the biggest refactor done on this bot to date. Bot should be able to perform well at scale now. There might be some bugs here and there that I haven't found myself, so please report any issues you find!
+
+### Fixes
+- Fixed the bot being really slow for some crucial commands
+
+### What exactly changed?
+I rewrote all of the code that creates, reads, updates, and deletes user inventory items (weapons, armors, mods). Why? Well, a single person (bowl of fruit) opened 800k coins worth of crates which subsequently increased the bot's response time from ~2 seconds to several minutes for commands such as `/profile` and `/fight`. This exposed an incredibly weak area in the bot's database system. Thanks to that person, the bot's database system got a long-needed redesign.
+
+The slowdown came from how I stored users' gear information in the database–weapons, armors, and mods were put in arrays inside the users' documents (think of a document as a save file). When a user obtained a gear, it would be added to the appropriate array in the user's document. Why was this a problem? Massive arrays are actually [pretty discouraged by the database developers](https://www.mongodb.com/developer/products/mongodb/schema-design-anti-pattern-massive-arrays/). Using them came with some massive performance overhead that I needed to obliterate. So I set out to implement the system recommended by the database developers', which was to put everyone's gear in a single collection (it stores documents) and add references to the owner in each item. This system is much cleaner as it doesn't bloat the collection holding other user data (stats, settings, etc.). It's also more performant since querying documents is faster than objects in arrays.
+
+The main challenge came from implementing the new design while keeping everything the same and not breaking anything. Most of the bot is reliant on user gear. After all, that's the point of the game. Thankfully, TypeScript came in clutch with its handy transpiler. Any obvious issues that needed fixing were diagnosed right on the spot. Had I been using a language that doesn't check types at compile time, this refactor would've taken 5 days instead of 5 hours. It was still a really stressful 5 hours, though. I had to change A LOT of code: ![img](https://media.discordapp.net/attachments/1076312943580426240/1085395483528269834/image.png?width=736&height=93)
+
+Moral of the story: plan ahead  
+That's the end of my mini dev-log
+
+
 # [23.03.0] - 2023-03-13
 Weekly merchant, supercharged attacks, and a bunch of other random things
 
