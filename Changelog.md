@@ -1,5 +1,12 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+# [23.03.2] - 2023-03-17
+Hotfix
+
+### Fixes
+- `/leaderboard` now shows your correct ranking if you aren't in the top 10
+- Daily notifications shouldn't go wild and send you 5 messages in the span of 2 hours anymore
+
 # [23.03.1] - 2023-03-14
 Probably the biggest refactor done on this bot to date. Bot should be able to perform well at scale now. There might be some bugs here and there that I haven't found myself, so please report any issues you find!
 
