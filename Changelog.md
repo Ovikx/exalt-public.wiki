@@ -1,5 +1,11 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+# [23.03.3] - 2023-03-18
+Another hotfix
+
+### Fixes
+- Fixed a critical bug where squad war fights wouldn't work if the enemy isn't in the support server
+
 # [23.03.2] - 2023-03-17
 Hotfix
 
