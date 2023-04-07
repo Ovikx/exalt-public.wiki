@@ -1,5 +1,22 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+# [23.04.0] - 2023-04-07
+A few fixes with some crucial changes
+
+### New features
+- An "sell everything but X and S class" choice for `/sell-all`'s `class` option
+
+### Changes
+- Scaling rewards for Biome 10! Coins & XP rewards now scale with the enemy's rating
+- Vote reward has been uncapped! Go hams
+- Exalted mods no longer appear in the Selzen Merchant's shop (it was too OP)
+- Squad names must be alphanumeric now
+
+### Fixes
+- Added daily notifications setting to `/settings` embed
+- Daily notifications shouldn't spam you anymore
+- Fixed move names being assigned incorrectly in the Selzen Merchant's shop
+
 # [23.03.3] - 2023-03-18
 Another hotfix
 
