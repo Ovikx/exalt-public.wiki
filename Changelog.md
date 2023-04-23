@@ -1,5 +1,14 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+# [23.04.1] - 2023-04-23
+Small update
+
+### Changes
+- Fortress balance: if the damage of the attack you're blocking exceeds a certain threshold (which is defined by the strength of your shield), then the block will fail
+- Added more helpful error messages for `/equip`
+- Inventory cap: I refuse to let you guys blow up my database, so there is now an inventory cap of 10,000 items
+- Active message count shouldn't be high anymore
+
 # [23.04.0] - 2023-04-07
 A few fixes with some crucial changes
 
