@@ -1,5 +1,20 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+# [23.05.0] - 2023-05-15
+Regular update
+
+### New features
+- `/squad disband`: Deletes your squad
+- `exclude-equipped` option for `/inventory`: Hides your equipped items from the list
+- 1.5x coin/XP bonus on weekends
+
+### Changes
+- Equipped move limit has been increased from 3 moves to 4 moves because I lost a wager
+- Your squad name now appears in your `/profile`
+- You can no longer gain rating from `/fight` if the rating difference between you and the enemy exceeds 100
+- Prices for `/merchant` weapons and armor now correlate with their stats (better stats = higher price)
+- The excerpt system has been removed completely; the new, better excerpt collection system will release later
+
 # [23.04.1] - 2023-04-23
 Small update
 
