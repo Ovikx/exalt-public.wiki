@@ -1,5 +1,23 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+# [23.06.0] - 2023-06-03
+Scrapyard is here!
+
+### New features
+- The Scrapyard: a way for users to drop items for other users to pick up later (it's basically a better and cooler `/sell`)
+    - `/scrapyard drop`: Drop an item with an optional message attached into the Scrapyard and get another user's item or coins (squad coins too if you drop an S-class item)
+    - `/scrapyard steal`: OR steal an item after completing a puzzle minigame (it's kind of difficult and dope, trust me)
+    - `/scrapyard view`: See what's in the Scrapyard
+- `/clear-commands`: Use this to clear all of your active commands if they bug out on you
+
+### Changes
+- Equipped items in `/inventory` now have a green check mark next to them
+- +5% to Fire Up's attack bonus for all classes (except X, which received +10%)
+- Added Scrapyard steals/drops to `/profile` stats and `/leaderboard`
+
+### Fixes
+- Removed some unintentional markdown (there might be more, let me know if you find any)
+
 # [23.05.0] - 2023-05-15
 Regular update
 
