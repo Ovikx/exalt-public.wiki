@@ -1,5 +1,19 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
+# [23.06.1] - 2023-06-04
+Potential `/scrapyard steal` (hard mode) fix among some new additions/changes
+
+### New features
+- Two new achievements: one for 200 scrapyard drops and another one for 100 hard mode `/scrapyard steal`'s
+- `/cooldowns`: Displays your command cooldowns
+
+### Changes
+- `/scrapyard steal`'s cooldown resets once you do a `/scrapyard drop`
+
+### Fixes
+- We're experimenting with a potential fix for the bot crashing while performing the initial calculations for `/scrapyard steal`; that said, it might still crash. If it does, let me know ASAP
+- Fixed move upgrades not displaying properly in the `/scrapyard` commands
+
 # [23.06.0] - 2023-06-03
 Scrapyard is here!
 
