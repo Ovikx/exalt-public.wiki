@@ -1,6 +1,6 @@
 All updates will be posted here. Versioning schema is YY.MM.PATCH_VERSION. For example, the first patch in March of 2020 would be 20.03.1.
 
-# [23.06.1] - 2023-06-04
+# [23.06.1] - 2023-06-05
 Potential `/scrapyard steal` (hard mode) fix among some new additions/changes
 
 ### New features
